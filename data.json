@@ -138,6 +138,24 @@
    "updatedAt": 1795746526727,
    "energy": 4,
    "focus": 3
+  },
+  "2026-12-01": {
+   "date": "2026-12-01",
+   "sessions": [],
+   "deletedSessions": [],
+   "checks": {
+    "news": true,
+    "rev": true,
+    "mcq": true
+   },
+   "mcq": {
+    "att": 10,
+    "cor": 8
+   },
+   "updatedAt": 1796222644579,
+   "energy": 4,
+   "focus": 4,
+   "note": "Did some math related mcqs (hcf and lcm)"
   }
  },
  "milestones": {
@@ -333,5 +351,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-11-27T02:28:51.251Z"
+ "exportedAt": "2026-12-02T14:44:08.366Z"
 }

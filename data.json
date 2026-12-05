@@ -166,15 +166,37 @@
      "min": 68,
      "at": 1796450288176,
      "manual": true
+    },
+    {
+     "id": "mxa2vgy6sznqv",
+     "subject": "Current Affairs",
+     "min": 43,
+     "at": 1796452313628
+    },
+    {
+     "id": "mxa2vkz29nzd1",
+     "subject": "Current Affairs",
+     "min": 7,
+     "at": 1796454921710,
+     "manual": true
     }
    ],
    "deletedSessions": [],
-   "checks": {},
-   "mcq": {
-    "att": 0,
-    "cor": 0
+   "checks": {
+    "news": true,
+    "ca": true,
+    "rev": true,
+    "mcq": true
    },
-   "updatedAt": 1796450288176
+   "mcq": {
+    "att": 10,
+    "cor": 4
+   },
+   "updatedAt": 1796454955699,
+   "work": 0,
+   "sleep": 7,
+   "energy": 4,
+   "focus": 4
   }
  },
  "milestones": {
@@ -370,5 +392,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-05T06:00:18.026Z"
+ "exportedAt": "2026-12-05T07:16:02.069Z"
 }

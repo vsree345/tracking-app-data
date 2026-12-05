@@ -191,6 +191,12 @@
      "subject": "Anthropology P1",
      "min": 54,
      "at": 1796481479304
+    },
+    {
+     "id": "mxans17u1wpwi",
+     "subject": "Anthropology P1",
+     "min": 74,
+     "at": 1796485606155
     }
    ],
    "deletedSessions": [],
@@ -204,7 +210,7 @@
     "att": 10,
     "cor": 4
    },
-   "updatedAt": 1796484692734,
+   "updatedAt": 1796490028074,
    "work": 0,
    "sleep": 7,
    "energy": 4,
@@ -404,5 +410,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-05T15:46:45.887Z"
+ "exportedAt": "2026-12-05T17:00:30.498Z"
 }

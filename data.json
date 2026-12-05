@@ -156,6 +156,25 @@
    "energy": 4,
    "focus": 4,
    "note": "Did some math related mcqs (hcf and lcm)"
+  },
+  "2026-12-05": {
+   "date": "2026-12-05",
+   "sessions": [
+    {
+     "id": "mxa049pscmqu4",
+     "subject": "Polity",
+     "min": 68,
+     "at": 1796450288176,
+     "manual": true
+    }
+   ],
+   "deletedSessions": [],
+   "checks": {},
+   "mcq": {
+    "att": 0,
+    "cor": 0
+   },
+   "updatedAt": 1796450288176
   }
  },
  "milestones": {
@@ -351,5 +370,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-02T14:44:08.366Z"
+ "exportedAt": "2026-12-05T06:00:18.026Z"
 }

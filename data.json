@@ -179,6 +179,12 @@
      "min": 7,
      "at": 1796454921710,
      "manual": true
+    },
+    {
+     "id": "mxaaywsk5xt8e",
+     "subject": "Anthropology P1",
+     "min": 52,
+     "at": 1796465414409
     }
    ],
    "deletedSessions": [],
@@ -192,7 +198,7 @@
     "att": 10,
     "cor": 4
    },
-   "updatedAt": 1796454955699,
+   "updatedAt": 1796468513924,
    "work": 0,
    "sleep": 7,
    "energy": 4,
@@ -392,5 +398,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-05T07:16:02.069Z"
+ "exportedAt": "2026-12-05T11:11:32.578Z"
 }

@@ -228,6 +228,30 @@
    "sleep": 7,
    "energy": 4,
    "focus": 4
+  },
+  "2026-12-06": {
+   "date": "2026-12-06",
+   "sessions": [
+    {
+     "id": "mxb78uomj3ds8",
+     "subject": "Polity",
+     "min": 6,
+     "at": 1796522390648
+    }
+   ],
+   "deletedSessions": [],
+   "checks": {
+    "rev": true
+   },
+   "mcq": {
+    "att": 5,
+    "cor": 4
+   },
+   "updatedAt": 1796522751205,
+   "sleep": 6,
+   "work": 0,
+   "energy": 4,
+   "focus": 4
   }
  },
  "milestones": {
@@ -423,5 +447,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-06T01:59:44.499Z"
+ "exportedAt": "2026-12-06T02:05:53.641Z"
 }

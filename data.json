@@ -197,6 +197,19 @@
      "subject": "Anthropology P1",
      "min": 74,
      "at": 1796485606155
+    },
+    {
+     "id": "mxaqlannyrgb1",
+     "subject": "Current Affairs",
+     "min": 10,
+     "at": 1796494142206
+    },
+    {
+     "id": "mxaqlnp9x4ps0",
+     "subject": "Current Affairs",
+     "min": 120,
+     "at": 1796494769469,
+     "manual": true
     }
    ],
    "deletedSessions": [],
@@ -210,7 +223,7 @@
     "att": 10,
     "cor": 4
    },
-   "updatedAt": 1796490028074,
+   "updatedAt": 1796494769469,
    "work": 0,
    "sleep": 7,
    "energy": 4,
@@ -410,5 +423,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-05T17:00:30.498Z"
+ "exportedAt": "2026-12-06T01:59:44.499Z"
 }

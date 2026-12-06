@@ -243,6 +243,12 @@
      "subject": "Polity",
      "min": 31,
      "at": 1796565840756
+    },
+    {
+     "id": "mxbzd92doefy7",
+     "subject": "Polity",
+     "min": 19,
+     "at": 1796568806165
     }
    ],
    "deletedSessions": [],
@@ -253,7 +259,7 @@
     "att": 5,
     "cor": 4
    },
-   "updatedAt": 1796567700257,
+   "updatedAt": 1796569959974,
    "sleep": 6,
    "work": 0,
    "energy": 4,
@@ -453,5 +459,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-06T14:35:00.447Z"
+ "exportedAt": "2026-12-06T15:12:40.171Z"
 }

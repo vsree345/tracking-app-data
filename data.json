@@ -292,6 +292,12 @@
      "min": 20,
      "at": 1796656900973,
      "manual": true
+    },
+    {
+     "id": "mxdga0geci612",
+     "subject": "Essay",
+     "min": 27,
+     "at": 1796657221054
     }
    ],
    "deletedSessions": [],
@@ -302,7 +308,7 @@
     "att": 0,
     "cor": 0
    },
-   "updatedAt": 1796656900973
+   "updatedAt": 1796658828495
   }
  },
  "milestones": {
@@ -498,5 +504,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-07T15:27:00.575Z"
+ "exportedAt": "2026-12-07T15:56:01.726Z"
 }

@@ -279,7 +279,14 @@
   },
   "2026-12-07": {
    "date": "2026-12-07",
-   "sessions": [],
+   "sessions": [
+    {
+     "id": "mxdbrep26rsw5",
+     "subject": "Polity",
+     "min": 56,
+     "at": 1796647898202
+    }
+   ],
    "deletedSessions": [],
    "checks": {
     "news": true
@@ -288,7 +295,7 @@
     "att": 0,
     "cor": 0
    },
-   "updatedAt": 1796647900159
+   "updatedAt": 1796651242022
   }
  },
  "milestones": {
@@ -484,5 +491,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-07T13:02:06.080Z"
+ "exportedAt": "2026-12-07T14:04:55.372Z"
 }

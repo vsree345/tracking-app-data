@@ -276,6 +276,19 @@
    "work": 0,
    "energy": 4,
    "focus": 4
+  },
+  "2026-12-07": {
+   "date": "2026-12-07",
+   "sessions": [],
+   "deletedSessions": [],
+   "checks": {
+    "news": true
+   },
+   "mcq": {
+    "att": 0,
+    "cor": 0
+   },
+   "updatedAt": 1796647900159
   }
  },
  "milestones": {
@@ -471,5 +484,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-06T18:16:33.501Z"
+ "exportedAt": "2026-12-07T13:02:06.080Z"
 }

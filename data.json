@@ -298,18 +298,28 @@
      "subject": "Essay",
      "min": 27,
      "at": 1796657221054
+    },
+    {
+     "id": "mxdjsjatwep1s",
+     "subject": "Polity",
+     "min": 69,
+     "at": 1796660563339
     }
    ],
    "deletedSessions": [],
    "checks": {
-    "news": true
+    "news": true,
+    "rev": false,
+    "mcq": true
    },
    "mcq": {
-    "att": 0,
-    "cor": 0
+    "att": 10,
+    "cor": 8
    },
-   "updatedAt": 1796658970227,
-   "focus": 5
+   "updatedAt": 1796664796772,
+   "focus": 5,
+   "work": 10.5,
+   "note": "10.5 hours at work include the gym session in the morning as well. "
   }
  },
  "milestones": {
@@ -505,5 +515,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-07T16:06:18.241Z"
+ "exportedAt": "2026-12-07T17:33:19.307Z"
 }

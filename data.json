@@ -327,6 +327,24 @@
    "work": 10.5,
    "note": "10.5 hours at work include the gym session in the morning as well. \n\nRead ncert book our pasts 2 class 7 for a light warm up",
    "energy": 4
+  },
+  "2026-12-08": {
+   "date": "2026-12-08",
+   "sessions": [
+    {
+     "id": "mxe2xsqrh5b4n",
+     "subject": "Anthropology P1",
+     "min": 43,
+     "at": 1796694333195
+    }
+   ],
+   "deletedSessions": [],
+   "checks": {},
+   "mcq": {
+    "att": 0,
+    "cor": 0
+   },
+   "updatedAt": 1796696889796
   }
  },
  "milestones": {
@@ -522,5 +540,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-07T18:24:00.508Z"
+ "exportedAt": "2026-12-08T02:43:24.337Z"
 }

@@ -376,13 +376,14 @@
    ],
    "deletedSessions": [],
    "checks": {
-    "mcq": true
+    "mcq": true,
+    "news": true
    },
    "mcq": {
     "att": 10,
     "cor": 8
    },
-   "updatedAt": 1796836987858,
+   "updatedAt": 1796841057370,
    "work": 7,
    "energy": 4,
    "focus": 4,
@@ -583,5 +584,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-09T17:23:10.801Z"
+ "exportedAt": "2026-12-09T18:31:02.678Z"
 }

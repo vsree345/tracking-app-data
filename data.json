@@ -360,6 +360,12 @@
      "subject": "Essay",
      "min": 32,
      "at": 1796783294492
+    },
+    {
+     "id": "mxg7l6rlbpyks",
+     "subject": "Polity",
+     "min": 37,
+     "at": 1796823390566
     }
    ],
    "deletedSessions": [],
@@ -368,7 +374,7 @@
     "att": 0,
     "cor": 0
    },
-   "updatedAt": 1796785240527
+   "updatedAt": 1796825631875
   }
  },
  "milestones": {
@@ -564,5 +570,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-09T13:36:12.899Z"
+ "exportedAt": "2026-12-09T14:13:52.075Z"
 }

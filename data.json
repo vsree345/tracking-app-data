@@ -389,6 +389,24 @@
    "focus": 4,
    "sleep": 7,
    "note": "Completed polity chapter 3 "
+  },
+  "2026-12-10": {
+   "date": "2026-12-10",
+   "sessions": [
+    {
+     "id": "mxgiedpcewmze",
+     "subject": "Current Affairs",
+     "min": 40,
+     "at": 1796841378261
+    }
+   ],
+   "deletedSessions": [],
+   "checks": {},
+   "mcq": {
+    "att": 0,
+    "cor": 0
+   },
+   "updatedAt": 1796843790048
   }
  },
  "milestones": {
@@ -584,5 +602,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-09T18:31:02.678Z"
+ "exportedAt": "2026-12-09T19:16:41.970Z"
 }

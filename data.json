@@ -354,6 +354,12 @@
      "subject": "Anthropology P1",
      "min": 2,
      "at": 1796783012291
+    },
+    {
+     "id": "mxfjjglruabaq",
+     "subject": "Essay",
+     "min": 32,
+     "at": 1796783294492
     }
    ],
    "deletedSessions": [],
@@ -362,7 +368,7 @@
     "att": 0,
     "cor": 0
    },
-   "updatedAt": 1796783106221
+   "updatedAt": 1796785240527
   }
  },
  "milestones": {
@@ -558,5 +564,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-09T02:28:13.031Z"
+ "exportedAt": "2026-12-09T13:36:12.899Z"
 }

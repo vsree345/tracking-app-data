@@ -366,6 +366,12 @@
      "subject": "Polity",
      "min": 37,
      "at": 1796823390566
+    },
+    {
+     "id": "mxge8d5ngeura",
+     "subject": "Polity",
+     "min": 122,
+     "at": 1796829468591
     }
    ],
    "deletedSessions": [],
@@ -374,7 +380,7 @@
     "att": 0,
     "cor": 0
    },
-   "updatedAt": 1796825631875
+   "updatedAt": 1796836790940
   }
  },
  "milestones": {
@@ -570,5 +576,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-09T14:13:52.075Z"
+ "exportedAt": "2026-12-09T17:22:25.069Z"
 }

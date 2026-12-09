@@ -375,12 +375,19 @@
     }
    ],
    "deletedSessions": [],
-   "checks": {},
-   "mcq": {
-    "att": 0,
-    "cor": 0
+   "checks": {
+    "mcq": true
    },
-   "updatedAt": 1796836790940
+   "mcq": {
+    "att": 10,
+    "cor": 8
+   },
+   "updatedAt": 1796836987858,
+   "work": 7,
+   "energy": 4,
+   "focus": 4,
+   "sleep": 7,
+   "note": "Completed polity chapter 3 "
   }
  },
  "milestones": {
@@ -576,5 +583,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-09T17:22:25.069Z"
+ "exportedAt": "2026-12-09T17:23:10.801Z"
 }

@@ -372,6 +372,13 @@
      "subject": "Polity",
      "min": 122,
      "at": 1796829468591
+    },
+    {
+     "id": "mxgieyp55encs",
+     "subject": "Current Affairs",
+     "min": 20,
+     "at": 1796843817257,
+     "manual": true
     }
    ],
    "deletedSessions": [],
@@ -383,7 +390,7 @@
     "att": 10,
     "cor": 8
    },
-   "updatedAt": 1796841057370,
+   "updatedAt": 1796843817257,
    "work": 7,
    "energy": 4,
    "focus": 4,
@@ -392,21 +399,16 @@
   },
   "2026-12-10": {
    "date": "2026-12-10",
-   "sessions": [
-    {
-     "id": "mxgiedpcewmze",
-     "subject": "Current Affairs",
-     "min": 40,
-     "at": 1796841378261
-    }
+   "sessions": [],
+   "deletedSessions": [
+    "mxgiedpcewmze"
    ],
-   "deletedSessions": [],
    "checks": {},
    "mcq": {
     "att": 0,
     "cor": 0
    },
-   "updatedAt": 1796843790048
+   "updatedAt": 1796843806335
   }
  },
  "milestones": {
@@ -602,5 +604,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-09T19:16:41.970Z"
+ "exportedAt": "2026-12-10T03:01:01.743Z"
 }

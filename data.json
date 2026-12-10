@@ -405,6 +405,13 @@
      "subject": "Ancient & Medieval",
      "min": 60,
      "at": 1796871678363
+    },
+    {
+     "id": "mxh2r3ol9m6mt",
+     "subject": "Ancient & Medieval",
+     "min": 55,
+     "at": 1796877975909,
+     "manual": true
     }
    ],
    "deletedSessions": [
@@ -415,8 +422,8 @@
     "att": 0,
     "cor": 0
    },
-   "updatedAt": 1796875338015,
-   "note": "I read class 7 ncert as a warm up ( chapter new kings and kingdoms) now reading the ancient Indian history chapter 1 class X1 ncert ) "
+   "updatedAt": 1796878001238,
+   "note": "I read class 7 ncert as a warm up ( chapter new kings and kingdoms) now reading the ancient Indian history chapter 1 class X1 ncert ) \nCompleted the ancient India ncert old chapter 1. "
   }
  },
  "milestones": {
@@ -612,5 +619,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-10T04:02:20.469Z"
+ "exportedAt": "2026-12-10T06:43:09.736Z"
 }

@@ -424,18 +424,30 @@
      "subject": "Polity",
      "min": 33,
      "at": 1796915603710
+    },
+    {
+     "id": "mxhv3rbg3mhs4",
+     "subject": "Polity",
+     "min": 62,
+     "at": 1796921867376
     }
    ],
    "deletedSessions": [
     "mxgiedpcewmze"
    ],
-   "checks": {},
-   "mcq": {
-    "att": 0,
-    "cor": 0
+   "checks": {
+    "pyq": true
    },
-   "updatedAt": 1796917601555,
-   "note": "I read class 7 ncert as a warm up ( chapter new kings and kingdoms) now reading the ancient Indian history chapter 1 class X1 ncert ) \nCompleted the ancient India ncert old chapter 1. "
+   "mcq": {
+    "att": 27,
+    "cor": 23
+   },
+   "updatedAt": 1796928277972,
+   "note": "I read class 7 ncert as a warm up ( chapter new kings and kingdoms) now reading the ancient Indian history chapter 1 class X1 ncert ) \nCompleted the ancient India ncert old chapter 1. ",
+   "work": 8,
+   "sleep": 5,
+   "energy": 4,
+   "focus": 3
   }
  },
  "milestones": {
@@ -652,5 +664,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-10T16:57:47.100Z"
+ "exportedAt": "2026-12-10T18:44:42.304Z"
 }

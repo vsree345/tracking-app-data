@@ -418,6 +418,12 @@
      "subject": "Polity",
      "min": 57,
      "at": 1796912158842
+    },
+    {
+     "id": "mxhqcf0yq007z",
+     "subject": "Polity",
+     "min": 33,
+     "at": 1796915603710
     }
    ],
    "deletedSessions": [
@@ -428,7 +434,7 @@
     "att": 0,
     "cor": 0
    },
-   "updatedAt": 1796915595442,
+   "updatedAt": 1796917601555,
    "note": "I read class 7 ncert as a warm up ( chapter new kings and kingdoms) now reading the ancient Indian history chapter 1 class X1 ncert ) \nCompleted the ancient India ncert old chapter 1. "
   }
  },
@@ -646,5 +652,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-10T15:13:22.814Z"
+ "exportedAt": "2026-12-10T16:57:47.100Z"
 }

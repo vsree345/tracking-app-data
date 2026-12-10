@@ -399,7 +399,14 @@
   },
   "2026-12-10": {
    "date": "2026-12-10",
-   "sessions": [],
+   "sessions": [
+    {
+     "id": "mxh15jsa45ssg",
+     "subject": "Ancient & Medieval",
+     "min": 60,
+     "at": 1796871678363
+    }
+   ],
    "deletedSessions": [
     "mxgiedpcewmze"
    ],
@@ -408,7 +415,7 @@
     "att": 0,
     "cor": 0
    },
-   "updatedAt": 1796843806335
+   "updatedAt": 1796875290731
   }
  },
  "milestones": {
@@ -604,5 +611,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-10T03:01:01.743Z"
+ "exportedAt": "2026-12-10T04:01:30.935Z"
 }

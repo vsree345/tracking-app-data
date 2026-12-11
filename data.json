@@ -448,6 +448,25 @@
    "sleep": 5,
    "energy": 4,
    "focus": 3
+  },
+  "2026-12-11": {
+   "date": "2026-12-11",
+   "sessions": [
+    {
+     "id": "mxiiih2glwoyf",
+     "subject": "Current Affairs",
+     "min": 15,
+     "at": 1796964913384,
+     "manual": true
+    }
+   ],
+   "deletedSessions": [],
+   "checks": {},
+   "mcq": {
+    "att": 0,
+    "cor": 0
+   },
+   "updatedAt": 1796964913384
   }
  },
  "milestones": {
@@ -664,5 +683,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-10T18:44:42.304Z"
+ "exportedAt": "2026-12-11T07:03:46.045Z"
 }

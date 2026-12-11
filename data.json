@@ -464,6 +464,12 @@
      "subject": "CSAT",
      "min": 19,
      "at": 1796999575840
+    },
+    {
+     "id": "mxjbvc2xw5u6j",
+     "subject": "CSAT",
+     "min": 19,
+     "at": 1797013085784
     }
    ],
    "deletedSessions": [],
@@ -472,7 +478,7 @@
     "att": 0,
     "cor": 0
    },
-   "updatedAt": 1797000704009
+   "updatedAt": 1797014222313
   }
  },
  "milestones": {
@@ -689,5 +695,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-11T18:18:01.886Z"
+ "exportedAt": "2026-12-11T18:37:03.060Z"
 }

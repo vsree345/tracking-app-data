@@ -533,6 +533,12 @@
      "subject": "Current Affairs",
      "min": 14,
      "at": 1797089861499
+    },
+    {
+     "id": "mxktjbabckgdr",
+     "subject": "Ancient & Medieval",
+     "min": 91,
+     "at": 1797098878766
     }
    ],
    "deletedSessions": [],
@@ -546,7 +552,7 @@
     "att": 25,
     "cor": 16
    },
-   "updatedAt": 1797090706554,
+   "updatedAt": 1797104360676,
    "sleep": 9,
    "work": 0,
    "energy": 4,
@@ -767,5 +773,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-12T15:53:09.664Z"
+ "exportedAt": "2026-12-12T20:13:24.089Z"
 }

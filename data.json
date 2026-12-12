@@ -508,6 +508,12 @@
      "subject": "Polity",
      "min": 29,
      "at": 1797061942561
+    },
+    {
+     "id": "mxkdbjpf5i6rg",
+     "subject": "Polity",
+     "min": 30,
+     "at": 1797075337479
     }
    ],
    "deletedSessions": [],
@@ -519,7 +525,7 @@
     "att": 0,
     "cor": 0
    },
-   "updatedAt": 1797063699099
+   "updatedAt": 1797077124483
   }
  },
  "milestones": {
@@ -736,5 +742,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-12T11:35:36.438Z"
+ "exportedAt": "2026-12-12T13:17:55.179Z"
 }

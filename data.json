@@ -520,18 +520,26 @@
      "subject": "Polity",
      "min": 29,
      "at": 1797081475301
+    },
+    {
+     "id": "mxkjjtzmew3q9",
+     "subject": "Answer Writing",
+     "min": 30,
+     "at": 1797087588754,
+     "manual": true
     }
    ],
    "deletedSessions": [],
    "checks": {
     "news": true,
-    "ca": true
+    "ca": true,
+    "ans": true
    },
    "mcq": {
     "att": 0,
     "cor": 0
    },
-   "updatedAt": 1797083189527
+   "updatedAt": 1797087588755
   }
  },
  "milestones": {
@@ -748,5 +756,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-12T13:46:29.705Z"
+ "exportedAt": "2026-12-12T15:31:43.818Z"
 }

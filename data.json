@@ -533,13 +533,18 @@
    "checks": {
     "news": true,
     "ca": true,
-    "ans": true
+    "ans": true,
+    "pyq": true
    },
    "mcq": {
-    "att": 0,
-    "cor": 0
+    "att": 25,
+    "cor": 16
    },
-   "updatedAt": 1797087588755
+   "updatedAt": 1797089701142,
+   "sleep": 9,
+   "work": 0,
+   "energy": 4,
+   "focus": 4
   }
  },
  "milestones": {
@@ -756,5 +761,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-12T15:31:43.818Z"
+ "exportedAt": "2026-12-12T15:35:04.222Z"
 }

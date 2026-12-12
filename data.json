@@ -496,15 +496,23 @@
      "subject": "Current Affairs",
      "min": 3,
      "at": 1797058495937
+    },
+    {
+     "id": "mxk3plc5wq8ez",
+     "subject": "Current Affairs",
+     "min": 28,
+     "at": 1797059312044
     }
    ],
    "deletedSessions": [],
-   "checks": {},
+   "checks": {
+    "news": true
+   },
    "mcq": {
     "att": 0,
     "cor": 0
    },
-   "updatedAt": 1797058677062
+   "updatedAt": 1797060992865
   }
  },
  "milestones": {
@@ -721,5 +729,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-12T07:08:31.407Z"
+ "exportedAt": "2026-12-12T07:36:35.943Z"
 }

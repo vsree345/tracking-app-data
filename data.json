@@ -490,6 +490,12 @@
      "min": 30,
      "at": 1797058495229,
      "manual": true
+    },
+    {
+     "id": "mxk2c5l226r6c",
+     "subject": "Current Affairs",
+     "min": 3,
+     "at": 1797058495937
     }
    ],
    "deletedSessions": [],
@@ -498,7 +504,7 @@
     "att": 0,
     "cor": 0
    },
-   "updatedAt": 1797058495229
+   "updatedAt": 1797058677062
   }
  },
  "milestones": {
@@ -715,5 +721,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-12T06:57:53.866Z"
+ "exportedAt": "2026-12-12T07:08:31.407Z"
 }

@@ -557,6 +557,24 @@
    "work": 0,
    "energy": 4,
    "focus": 4
+  },
+  "2026-12-13": {
+   "date": "2026-12-13",
+   "sessions": [
+    {
+     "id": "mxkw362y9xf3v",
+     "subject": "Ancient & Medieval",
+     "min": 37,
+     "at": 1797106405416
+    }
+   ],
+   "deletedSessions": [],
+   "checks": {},
+   "mcq": {
+    "att": 0,
+    "cor": 0
+   },
+   "updatedAt": 1797108646283
   }
  },
  "milestones": {
@@ -773,5 +791,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-12T20:13:24.089Z"
+ "exportedAt": "2026-12-12T20:51:32.252Z"
 }

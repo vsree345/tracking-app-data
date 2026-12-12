@@ -480,6 +480,25 @@
    },
    "updatedAt": 1797014255131,
    "note": "Did not study anything had to go out with frmds"
+  },
+  "2026-12-12": {
+   "date": "2026-12-12",
+   "sessions": [
+    {
+     "id": "mxk289a53f7ol",
+     "subject": "Current Affairs",
+     "min": 30,
+     "at": 1797058495229,
+     "manual": true
+    }
+   ],
+   "deletedSessions": [],
+   "checks": {},
+   "mcq": {
+    "att": 0,
+    "cor": 0
+   },
+   "updatedAt": 1797058495229
   }
  },
  "milestones": {
@@ -696,5 +715,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-12T03:45:30.455Z"
+ "exportedAt": "2026-12-12T06:57:53.866Z"
 }

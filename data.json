@@ -527,6 +527,12 @@
      "min": 30,
      "at": 1797087588754,
      "manual": true
+    },
+    {
+     "id": "mxklenp5i3k52",
+     "subject": "Current Affairs",
+     "min": 14,
+     "at": 1797089861499
     }
    ],
    "deletedSessions": [],
@@ -540,7 +546,7 @@
     "att": 25,
     "cor": 16
    },
-   "updatedAt": 1797089701142,
+   "updatedAt": 1797090706554,
    "sleep": 9,
    "work": 0,
    "energy": 4,
@@ -761,5 +767,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-12T15:35:04.222Z"
+ "exportedAt": "2026-12-12T15:53:09.664Z"
 }

@@ -572,15 +572,25 @@
      "subject": "CSAT",
      "min": 26,
      "at": 1797111433776
+    },
+    {
+     "id": "mxlfnm7vd0k00",
+     "subject": "Current Affairs",
+     "min": 60,
+     "at": 1797141513019,
+     "manual": true
     }
    ],
    "deletedSessions": [],
-   "checks": {},
+   "checks": {
+    "rev": false,
+    "news": true
+   },
    "mcq": {
     "att": 0,
     "cor": 0
    },
-   "updatedAt": 1797113002324
+   "updatedAt": 1797141513019
   }
  },
  "milestones": {
@@ -797,5 +807,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-13T05:57:58.916Z"
+ "exportedAt": "2026-12-13T05:59:05.329Z"
 }

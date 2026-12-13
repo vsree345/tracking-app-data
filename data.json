@@ -473,12 +473,14 @@
     }
    ],
    "deletedSessions": [],
-   "checks": {},
+   "checks": {
+    "rev": true
+   },
    "mcq": {
     "att": 0,
     "cor": 0
    },
-   "updatedAt": 1797014255131,
+   "updatedAt": 1797153958060,
    "note": "Did not study anything had to go out with frmds"
   },
   "2026-12-12": {
@@ -546,13 +548,14 @@
     "news": true,
     "ca": true,
     "ans": true,
-    "pyq": true
+    "pyq": true,
+    "rev": true
    },
    "mcq": {
     "att": 25,
     "cor": 16
    },
-   "updatedAt": 1797104360676,
+   "updatedAt": 1797153958060,
    "sleep": 9,
    "work": 0,
    "energy": 4,
@@ -589,14 +592,14 @@
    ],
    "deletedSessions": [],
    "checks": {
-    "rev": false,
+    "rev": true,
     "news": true
    },
    "mcq": {
     "att": 0,
     "cor": 0
    },
-   "updatedAt": 1797153661595
+   "updatedAt": 1797153958060
   }
  },
  "milestones": {
@@ -788,10 +791,10 @@
    "title": "Baseline Prelims mock (GS I, timed)",
    "subject": "Mock Test",
    "phase": 1,
-   "due": "2026-12-13",
+   "due": "2026-12-19",
    "done": false,
    "order": 1,
-   "updatedAt": 1796910505995
+   "updatedAt": 1797153958060
   },
   "p1-anthro-b": {
    "id": "p1-anthro-b",

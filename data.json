@@ -593,13 +593,19 @@
    "deletedSessions": [],
    "checks": {
     "rev": true,
-    "news": true
+    "news": true,
+    "ca": true,
+    "pyq": true,
+    "mcq": true
    },
    "mcq": {
     "att": 0,
     "cor": 0
    },
-   "updatedAt": 1797153958060
+   "updatedAt": 1797183541139,
+   "energy": 4,
+   "focus": 4,
+   "note": "I had to go out today...Will complete the anthro target on Monday I.e. tom and will also complete polity"
   }
  },
  "milestones": {
@@ -816,5 +822,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-13T09:21:01.836Z"
+ "exportedAt": "2026-12-13T17:39:08.914Z"
 }

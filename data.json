@@ -629,6 +629,13 @@
      "min": 26,
      "at": 1797274592947,
      "manual": true
+    },
+    {
+     "id": "mxnopqdnvgd6x",
+     "subject": "Polity",
+     "min": 51,
+     "at": 1797277660619,
+     "manual": true
     }
    ],
    "deletedSessions": [
@@ -636,38 +643,32 @@
    ],
    "checks": {
     "news": true,
-    "ca": true
+    "ca": true,
+    "mcq": true,
+    "rev": true,
+    "pyq": true,
+    "ans": false
    },
    "mcq": {
-    "att": 0,
-    "cor": 0
+    "att": 10,
+    "cor": 9
    },
-   "updatedAt": 1797274592947
+   "updatedAt": 1797277694963,
+   "work": 8
   },
   "2026-12-15": {
    "date": "2026-12-15",
-   "sessions": [
-    {
-     "id": "mxnmvnib5hmlb",
-     "subject": "Polity",
-     "min": 26,
-     "at": 1797274577603,
-     "manual": true
-    },
-    {
-     "id": "mxnop4y0od8ya",
-     "subject": "Polity",
-     "min": 51,
-     "at": 1797274594019
-    }
+   "sessions": [],
+   "deletedSessions": [
+    "mxnmvnib5hmlb",
+    "mxnop4y0od8ya"
    ],
-   "deletedSessions": [],
    "checks": {},
    "mcq": {
     "att": 0,
     "cor": 0
    },
-   "updatedAt": 1797277632840
+   "updatedAt": 1797277655526
   }
  },
  "milestones": {
@@ -884,5 +885,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-14T19:47:30.477Z"
+ "exportedAt": "2026-12-14T19:48:15.759Z"
 }

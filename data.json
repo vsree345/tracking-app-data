@@ -606,6 +606,30 @@
    "energy": 4,
    "focus": 4,
    "note": "I had to go out today...Will complete the anthro target on Monday I.e. tom and will also complete polity"
+  },
+  "2026-12-14": {
+   "date": "2026-12-14",
+   "sessions": [
+    {
+     "id": "mxmv259m01eit",
+     "subject": "Current Affairs",
+     "min": 30,
+     "at": 1797227851306,
+     "manual": true
+    }
+   ],
+   "deletedSessions": [
+    "mxmv1qngo07d6"
+   ],
+   "checks": {
+    "news": true,
+    "ca": true
+   },
+   "mcq": {
+    "att": 0,
+    "cor": 0
+   },
+   "updatedAt": 1797227851306
   }
  },
  "milestones": {
@@ -822,5 +846,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-13T17:39:08.914Z"
+ "exportedAt": "2026-12-14T05:57:35.748Z"
 }

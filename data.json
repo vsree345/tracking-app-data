@@ -658,7 +658,14 @@
   },
   "2026-12-15": {
    "date": "2026-12-15",
-   "sessions": [],
+   "sessions": [
+    {
+     "id": "mxoufck51pzl6",
+     "subject": "Polity",
+     "min": 46,
+     "at": 1797344986782
+    }
+   ],
    "deletedSessions": [
     "mxnmvnib5hmlb",
     "mxnop4y0od8ya"
@@ -668,7 +675,7 @@
     "att": 0,
     "cor": 0
    },
-   "updatedAt": 1797277655526
+   "updatedAt": 1797347720022
   }
  },
  "milestones": {
@@ -885,5 +892,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-14T19:48:15.759Z"
+ "exportedAt": "2026-12-15T15:29:52.556Z"
 }

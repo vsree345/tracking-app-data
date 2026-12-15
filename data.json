@@ -682,12 +682,18 @@
     "mxnmvnib5hmlb",
     "mxnop4y0od8ya"
    ],
-   "checks": {},
+   "checks": {
+    "news": true,
+    "mcq": true,
+    "pyq": true
+   },
    "mcq": {
     "att": 0,
     "cor": 0
    },
-   "updatedAt": 1797358758186
+   "updatedAt": 1797360379760,
+   "focus": 1,
+   "energy": 3
   }
  },
  "milestones": {
@@ -904,5 +910,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-15T18:22:09.121Z"
+ "exportedAt": "2026-12-15T18:46:22.570Z"
 }

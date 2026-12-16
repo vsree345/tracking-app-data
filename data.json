@@ -703,17 +703,35 @@
      "subject": "Current Affairs",
      "min": 42,
      "at": 1797388608201
+    },
+    {
+     "id": "mxqj8ulwbtes4",
+     "subject": "CSAT",
+     "min": 72,
+     "at": 1797445548030
+    },
+    {
+     "id": "mxqj99lzc4kmg",
+     "subject": "CSAT",
+     "min": 72,
+     "at": 1797449892839,
+     "manual": true
     }
    ],
    "deletedSessions": [
     "mxpirjsspvbjh"
    ],
-   "checks": {},
-   "mcq": {
-    "att": 0,
-    "cor": 0
+   "checks": {
+    "news": true,
+    "ca": true,
+    "mcq": true
    },
-   "updatedAt": 1797391131398
+   "mcq": {
+    "att": 18,
+    "cor": 16
+   },
+   "updatedAt": 1797449938053,
+   "note": "Had work today at office so couldn't complete polity today did csat practice though"
   }
  },
  "milestones": {
@@ -930,5 +948,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-16T03:50:19.453Z"
+ "exportedAt": "2026-12-16T19:39:00.266Z"
 }

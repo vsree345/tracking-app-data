@@ -751,6 +751,18 @@
     "cor": 0
    },
    "updatedAt": 1797481157989
+  },
+  "2026-12-18": {
+   "date": "2026-12-18",
+   "sessions": [],
+   "deletedSessions": [],
+   "checks": {},
+   "mcq": {
+    "att": 0,
+    "cor": 0
+   },
+   "note": "Nothing today..had a pooja at home. ",
+   "updatedAt": 1797603242179
   }
  },
  "milestones": {
@@ -967,5 +979,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-18T14:13:41.393Z"
+ "exportedAt": "2026-12-18T14:14:04.180Z"
 }

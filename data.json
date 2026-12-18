@@ -732,6 +732,25 @@
    },
    "updatedAt": 1797449938053,
    "note": "Had work today at office so couldn't complete polity today did csat practice though"
+  },
+  "2026-12-17": {
+   "date": "2026-12-17",
+   "sessions": [
+    {
+     "id": "mxr1vdydyjvh1",
+     "subject": "CSAT",
+     "min": 45,
+     "at": 1797481157989,
+     "manual": true
+    }
+   ],
+   "deletedSessions": [],
+   "checks": {},
+   "mcq": {
+    "att": 0,
+    "cor": 0
+   },
+   "updatedAt": 1797481157989
   }
  },
  "milestones": {
@@ -948,5 +967,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-16T19:39:00.266Z"
+ "exportedAt": "2026-12-18T14:13:41.393Z"
 }

@@ -763,6 +763,27 @@
    },
    "note": "Nothing today..had a pooja at home. ",
    "updatedAt": 1797603242179
+  },
+  "2026-12-21": {
+   "date": "2026-12-21",
+   "sessions": [
+    {
+     "id": "mxwqa1wtvrzq7",
+     "subject": "Current Affairs",
+     "min": 20,
+     "at": 1797824483885,
+     "manual": true
+    }
+   ],
+   "deletedSessions": [
+    "mxwq9w6kklpwk"
+   ],
+   "checks": {},
+   "mcq": {
+    "att": 0,
+    "cor": 0
+   },
+   "updatedAt": 1797824483885
   }
  },
  "milestones": {
@@ -979,5 +1000,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-18T14:14:04.180Z"
+ "exportedAt": "2026-12-22T15:35:36.534Z"
 }

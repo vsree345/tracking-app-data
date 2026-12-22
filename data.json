@@ -784,6 +784,24 @@
     "cor": 0
    },
    "updatedAt": 1797824483885
+  },
+  "2026-12-22": {
+   "date": "2026-12-22",
+   "sessions": [
+    {
+     "id": "mxyvwxysfclbg",
+     "subject": "Polity",
+     "min": 19,
+     "at": 1797953742211
+    }
+   ],
+   "deletedSessions": [],
+   "checks": {},
+   "mcq": {
+    "att": 0,
+    "cor": 0
+   },
+   "updatedAt": 1797954882293
   }
  },
  "milestones": {
@@ -1000,5 +1018,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-22T15:35:36.534Z"
+ "exportedAt": "2026-12-22T16:46:11.763Z"
 }

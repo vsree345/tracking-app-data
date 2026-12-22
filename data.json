@@ -795,13 +795,15 @@
      "at": 1797953742211
     }
    ],
-   "deletedSessions": [],
+   "deletedSessions": [
+    "mxyy6pwxvoao8"
+   ],
    "checks": {},
    "mcq": {
     "att": 0,
     "cor": 0
    },
-   "updatedAt": 1797954882293
+   "updatedAt": 1797958700531
   }
  },
  "milestones": {
@@ -1018,5 +1020,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-22T16:46:11.763Z"
+ "exportedAt": "2026-12-22T17:41:50.309Z"
 }

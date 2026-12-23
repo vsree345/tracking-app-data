@@ -805,6 +805,24 @@
    },
    "updatedAt": 1797961348414,
    "note": "Completed 2 pages of the fundamental rights"
+  },
+  "2026-12-23": {
+   "date": "2026-12-23",
+   "sessions": [
+    {
+     "id": "mxzi7ob9tnsgu",
+     "subject": "Polity",
+     "min": 44,
+     "at": 1797989711996
+    }
+   ],
+   "deletedSessions": [],
+   "checks": {},
+   "mcq": {
+    "att": 0,
+    "cor": 0
+   },
+   "updatedAt": 1797992334550
   }
  },
  "milestones": {
@@ -1021,5 +1039,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-22T17:42:32.113Z"
+ "exportedAt": "2026-12-23T19:42:24.911Z"
 }

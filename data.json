@@ -817,12 +817,15 @@
     }
    ],
    "deletedSessions": [],
-   "checks": {},
+   "checks": {
+    "news": true,
+    "ca": true
+   },
    "mcq": {
     "att": 0,
     "cor": 0
    },
-   "updatedAt": 1797992334550
+   "updatedAt": 1798054948963
   }
  },
  "milestones": {
@@ -1039,5 +1042,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-23T19:42:24.911Z"
+ "exportedAt": "2026-12-23T19:42:33.167Z"
 }

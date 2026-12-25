@@ -856,6 +856,24 @@
     "cor": 0
    },
    "updatedAt": 1798219058780
+  },
+  "2026-12-26": {
+   "date": "2026-12-26",
+   "sessions": [
+    {
+     "id": "my3e61egnw81g",
+     "subject": "Anthropology P1",
+     "min": 23,
+     "at": 1798226047861
+    }
+   ],
+   "deletedSessions": [],
+   "checks": {},
+   "mcq": {
+    "att": 0,
+    "cor": 0
+   },
+   "updatedAt": 1798227404441
   }
  },
  "milestones": {
@@ -1072,5 +1090,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-25T19:14:05.474Z"
+ "exportedAt": "2026-12-25T19:36:44.556Z"
 }

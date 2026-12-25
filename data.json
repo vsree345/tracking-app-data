@@ -841,6 +841,12 @@
      "subject": "Polity",
      "min": 53,
      "at": 1798207729037
+    },
+    {
+     "id": "my3975ukqvtjl",
+     "subject": "Anthropology P1",
+     "min": 33,
+     "at": 1798217067835
     }
    ],
    "deletedSessions": [],
@@ -849,7 +855,7 @@
     "att": 0,
     "cor": 0
    },
-   "updatedAt": 1798210918251
+   "updatedAt": 1798219058780
   }
  },
  "milestones": {
@@ -1066,5 +1072,5 @@
   "start": "2026-11-08",
   "updatedAt": 1794489617471
  },
- "exportedAt": "2026-12-25T16:44:21.684Z"
+ "exportedAt": "2026-12-25T19:14:05.474Z"
 }
